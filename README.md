@@ -7,6 +7,11 @@ links, event tracking, experiments, and the systems that verify the outcome.
 
 ## Selected work
 
+- **[event-contracts](https://github.com/iamroylim/event-contracts)** — an
+  offline Python CLI and typed API for catching analytics schema and privacy
+  drift before it reaches production.
+  [v0.1.0](https://github.com/iamroylim/event-contracts/releases/tag/v0.1.0)
+  ships 56 tests and clean-wheel CI across Python 3.12–3.14.
 - **[growth-skills](https://github.com/iamroylim/growth-skills)** — installable,
   testable Agent Skills for SEO surface audits, trend discovery, measurement
   contracts, and privacy-safe campaign links.
@@ -17,11 +22,6 @@ links, event tracking, experiments, and the systems that verify the outcome.
   [v0.1.0](https://github.com/iamroylim/auto-redirect/releases/tag/v0.1.0)
   ships typed redirect rules, deterministic query precedence, and 28 CI-backed
   tests.
-- **[event-contracts](https://github.com/iamroylim/event-contracts)** — an
-  offline Python CLI and typed API for catching analytics schema and privacy
-  drift before it reaches production.
-  [v0.1.0](https://github.com/iamroylim/event-contracts/releases/tag/v0.1.0)
-  ships 56 tests and clean-wheel CI across Python 3.12–3.14.
 - **[Vercel AI SDK contribution](https://github.com/vercel/ai/pull/17888)** —
   an open implementation PR for Zod 4 record conversion so JSON Schema
   preserves the record value schema instead of silently rejecting every key.
