@@ -12,6 +12,11 @@ links, event tracking, experiments, and the systems that verify the outcome.
   contracts, and privacy-safe campaign links.
   [v0.2.0](https://github.com/iamroylim/growth-skills/releases/tag/v0.2.0)
   ships four deterministic packages backed by 47 tests and cross-platform CI.
+- **[auto-redirect](https://github.com/iamroylim/auto-redirect)** — config-driven
+  short links and privacy-minimized click attribution on Cloudflare Workers.
+  [v0.1.0](https://github.com/iamroylim/auto-redirect/releases/tag/v0.1.0)
+  ships typed redirect rules, deterministic query precedence, and 28 CI-backed
+  tests.
 - **[Vercel AI SDK contribution](https://github.com/vercel/ai/pull/17888)** —
   fixes Zod 4 record conversion so JSON Schema preserves the record value
   schema instead of silently rejecting every key.
