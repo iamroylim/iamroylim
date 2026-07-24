@@ -17,6 +17,11 @@ links, event tracking, experiments, and the systems that verify the outcome.
   [v0.1.0](https://github.com/iamroylim/auto-redirect/releases/tag/v0.1.0)
   ships typed redirect rules, deterministic query precedence, and 28 CI-backed
   tests.
+- **[event-contracts](https://github.com/iamroylim/event-contracts)** — an
+  offline Python CLI and typed API for catching analytics schema and privacy
+  drift before it reaches production.
+  [v0.1.0](https://github.com/iamroylim/event-contracts/releases/tag/v0.1.0)
+  ships 56 tests and clean-wheel CI across Python 3.12–3.14.
 - **[Vercel AI SDK contribution](https://github.com/vercel/ai/pull/17888)** —
   fixes Zod 4 record conversion so JSON Schema preserves the record value
   schema instead of silently rejecting every key.
@@ -26,7 +31,7 @@ links, event tracking, experiments, and the systems that verify the outcome.
 - AI agents with explicit success criteria, verification, and human approval
 - Short-link and redirect systems that preserve attribution
 - Event pipelines that turn product behavior into reliable decisions
-- Growth tooling in TypeScript, JavaScript, Go, and Python
+- Growth tooling in Python, TypeScript, JavaScript, and Go
 
 I care about one practical question: can the system prove that the work
 actually happened?
