@@ -2,16 +2,26 @@
 
 AI engineer building agents for user growth.
 
-I build the infrastructure behind measurable growth: short links, event
-tracking, experiments, and the agents that operate them.
+I build the infrastructure behind measurable growth: agent workflows, short
+links, event tracking, experiments, and the systems that verify the outcome.
 
-## Current focus
+## Selected work
+
+- **[growth-skills](https://github.com/iamroylim/growth-skills)** — installable,
+  testable Agent Skills for SEO surface audits, trend discovery, measurement
+  contracts, and privacy-safe campaign links.
+  [v0.2.0](https://github.com/iamroylim/growth-skills/releases/tag/v0.2.0)
+  ships four deterministic packages backed by 47 tests and cross-platform CI.
+- **[Vercel AI SDK contribution](https://github.com/vercel/ai/pull/17888)** —
+  fixes Zod 4 record conversion so JSON Schema preserves the record value
+  schema instead of silently rejecting every key.
+
+## What I build
 
 - AI agents with explicit success criteria, verification, and human approval
 - Short-link and redirect systems that preserve attribution
 - Event pipelines that turn product behavior into reliable decisions
-- Growth tooling built with TypeScript, JavaScript, and Go
+- Growth tooling in TypeScript, JavaScript, Go, and Python
 
-## Working with
-
-TypeScript / JavaScript · Go · AI Agents · Analytics · Growth Systems
+I care about one practical question: can the system prove that the work
+actually happened?
