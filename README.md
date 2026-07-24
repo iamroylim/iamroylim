@@ -23,8 +23,8 @@ links, event tracking, experiments, and the systems that verify the outcome.
   [v0.1.0](https://github.com/iamroylim/event-contracts/releases/tag/v0.1.0)
   ships 56 tests and clean-wheel CI across Python 3.12–3.14.
 - **[Vercel AI SDK contribution](https://github.com/vercel/ai/pull/17888)** —
-  fixes Zod 4 record conversion so JSON Schema preserves the record value
-  schema instead of silently rejecting every key.
+  an open implementation PR for Zod 4 record conversion so JSON Schema
+  preserves the record value schema instead of silently rejecting every key.
 
 ## What I build
 
