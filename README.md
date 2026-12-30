@@ -1,37 +1,57 @@
-# Roy Lim
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Roy Lim — Durable Agent Runtimes, Verifiable Harnesses & Growth Infrastructure" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-AI engineer building agents for user growth.
+<p align="center">
+  <a href="https://iamroylim.github.io"><strong>Blog</strong></a> ·
+  <a href="https://iamroylim.github.io/series/"><strong>Agent Runtime Series (9 Parts)</strong></a> ·
+  <a href="https://github.com/iamroylim/tiny-agent"><strong>tiny-agent</strong></a> ·
+  <a href="https://iamroylim.github.io/about/"><strong>About</strong></a>
+</p>
 
-I build the infrastructure behind measurable growth: agent workflows, short
-links, event tracking, experiments, and the systems that verify the outcome.
+Full-stack & AI Agent engineer building **durable Agent Runtimes**, **verifiable Agent Harnesses**, and **growth infrastructure**.
+I care about one practical question: *can the system produce evidence that the work actually happened?*
 
-## Selected work
+---
 
-- **[event-contracts](https://github.com/iamroylim/event-contracts)** — an
-  offline Python CLI and typed API for catching analytics schema and privacy
-  drift before it reaches production.
-  [v0.1.0](https://github.com/iamroylim/event-contracts/releases/tag/v0.1.0)
-  ships 56 tests and clean-wheel CI across Python 3.12–3.14.
-- **[growth-skills](https://github.com/iamroylim/growth-skills)** — installable,
-  testable Agent Skills for SEO surface audits, trend discovery, measurement
-  contracts, and privacy-safe campaign links.
-  [v0.2.0](https://github.com/iamroylim/growth-skills/releases/tag/v0.2.0)
-  ships four deterministic packages backed by 47 tests and cross-platform CI.
-- **[auto-redirect](https://github.com/iamroylim/auto-redirect)** — config-driven
-  short links and privacy-minimized click attribution on Cloudflare Workers.
-  [v0.1.0](https://github.com/iamroylim/auto-redirect/releases/tag/v0.1.0)
-  ships typed redirect rules, deterministic query precedence, and 28 CI-backed
-  tests.
-- **[Vercel AI SDK contribution](https://github.com/vercel/ai/pull/17888)** —
-  an open implementation PR for Zod 4 record conversion so JSON Schema
-  preserves the record value schema instead of silently rejecting every key.
+### Featured Systems
 
-## What I build
+| System | Scope & Architecture | Verification |
+| :--- | :--- | :--- |
+| **[tiny-agent](https://github.com/iamroylim/tiny-agent)** | Lightweight, durable, inspectable **TypeScript Agent Runtime** — Control/Worker zero-RPC decoupling, PostgreSQL `SKIP LOCKED` + monotonic `epoch` fencing, immutable S3/OSS checkpoints, zero-hold HITL, 4-tier context budgeting & layered sandboxing. | `160+ tests` · `20 fault evals` · `5 ADRs` |
+| **[iamroylim.github.io](https://iamroylim.github.io)** | Personal engineering blog & **9-part series** *Building an Industrial Agent Runtime from Scratch* — architecture diagrams, cross-process protocols, state storage, context budgeting & fault verification. | `12 posts` · `Astro + GH Pages` |
+| **[growth-skills](https://github.com/iamroylim/growth-skills)** | Installable, testable **Agent Skills** for SEO surface audits, trend discovery, measurement contracts & privacy-safe attribution links. | `v0.2.0` · `47 tests` · `CI` |
+| **[event-contracts](https://github.com/iamroylim/event-contracts)** | Offline Python CLI & typed API for catching analytics schema drift and PII leakage in CI before production. | `v0.1.0` · `56 tests` · `Py 3.12–3.14` |
+| **[auto-redirect](https://github.com/iamroylim/auto-redirect)** | Config-driven edge short links and privacy-minimized first-party click attribution on Cloudflare Workers. | `v0.1.0` · `28 tests` |
+| **[seo-playbook](https://github.com/iamroylim/seo-playbook)** | Practical, opinionated technical SEO handbook for AI tools, SaaS products & multi-product site matrices. | `Open handbook` |
 
-- AI agents with explicit success criteria, verification, and human approval
-- Short-link and redirect systems that preserve attribution
-- Event pipelines that turn product behavior into reliable decisions
-- Growth tooling in Python, TypeScript, JavaScript, and Go
+---
 
-I care about one practical question: can the system prove that the work
-actually happened?
+### Selected Writing · *Industrial Agent Runtime Series* (ZH)
+
+- `01` · [Macro Topology: Why an Industrial Agent Isn't a `while` Loop](https://iamroylim.github.io/posts/tiny-agent-architecture/)
+- `02` · [Cross-Process Protocol: Redis Bellringer, Streaming Deltas & Resumable SSE](https://iamroylim.github.io/posts/agent-realtime-sse-and-redis-bellringer/)
+- `03` · [Runtime Core: `runLoop` State Machine, Doom-Loop Guardrails & Zero-Hold HITL](https://iamroylim.github.io/posts/durable-agent-runtime-notes/)
+- `04` · [Git-Style Sessions: Immutable S3/OSS Checkpoints & Non-Destructive Undo](https://iamroylim.github.io/posts/agent-git-session-and-snapshot-storage/)
+- `05` · [Context Engineering: Stable KV-Cache Prefixes & 4-Tier Deterministic Budgeting](https://iamroylim.github.io/posts/context-budgeting-for-long-agents/)
+- `09` · [Multi-Agent Read-Only Orchestration, Observability & 20 Fault-Injection Evals](https://iamroylim.github.io/posts/agent-orchestration-observability-and-fault-eval/)
+
+→ [Browse all 9 chapters on iamroylim.github.io/series](https://iamroylim.github.io/series/)
+
+---
+
+### Focus & Stack
+
+```toml
+[focus]
+runtime   = ["durable execution", "epoch fencing", "zero-hold HITL"]
+harness   = ["CLI / MCP surfaces", "versioned verifiers", "sandboxing"]
+growth    = ["edge attribution", "event contracts", "programmatic SEO"]
+
+[stack]
+languages = ["TypeScript", "Go", "Python"]
+data      = ["PostgreSQL", "Redis", "S3 / OSS", "Kafka"]
+edge_web  = ["Cloudflare Workers", "React", "Astro"]
+```
